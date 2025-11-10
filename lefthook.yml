@@ -1,0 +1,19 @@
+pre-commit:
+  parallel: true
+  commands:
+    gofmt:
+      run: go fmt ./...
+      stage_fixed: true
+      glob:
+        - "*.go"
+    lint:
+      run: golangci-lint run ./...
+    test:
+      run: go test ./...
+    gitleaks:
+      run: gitleaks detect --no-git -v
+
+commit-msg:
+  commands:
+    validate:
+      run: sh scripts/validate-commit-msg.sh {1}
