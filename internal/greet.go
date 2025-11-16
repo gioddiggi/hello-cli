@@ -10,7 +10,7 @@ var (
 		Use:   "greet",
 		Short: "Print a personalized greeting message",
 		Run: func(cmd *cobra.Command, args []string) {
-			cmd.Printf("Hello, %s! 👋", name)
+			cmd.Printf("Hello, %s! 👋\n", name)
 		},
 	}
 )

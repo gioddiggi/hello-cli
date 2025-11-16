@@ -7,7 +7,7 @@ import (
 
 var rootCmd = &cobra.Command{
 	Use:   "hello",
-	Short: "A simpleGo CLI to greet the world 🌍",
+	Short: "A simple Go CLI to greet the world 🌍",
 }
 
 func Execute() error {

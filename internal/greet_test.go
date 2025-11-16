@@ -14,12 +14,12 @@ func TestGreetCommand(t *testing.T) {
 		{
 			name:           "Default greetings",
 			args:           []string{},
-			expectedOutput: "Hello, world! 👋",
+			expectedOutput: "Hello, world! 👋\n",
 		},
 		{
 			name:           "Custom name with flag",
 			args:           []string{"--name", "Alice"},
-			expectedOutput: "Hello, Alice! 👋",
+			expectedOutput: "Hello, Alice! 👋\n",
 		},
 	}
 
