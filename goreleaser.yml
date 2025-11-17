@@ -1,0 +1,47 @@
+version: 2
+
+project_name: hello-cli
+dist: bin
+
+builds:
+  - id: hello-cli
+    main: main
+    goos:
+      - linux
+      - darwin
+    goarch:
+      - amd64
+      - arm64
+
+  - id: hello-cli-win
+    main: main
+    goos:
+      - windows
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - id: linux-mac-build
+    ids: [hello-cli]
+    formats: [tar.gz]
+    name_template: "hello-cli_{{ .Os }}_{{ .Arch }}"
+    files:
+      - LICENSE.txt
+      - README.md
+
+  - id: win-build
+    ids: [hello-cli-win]
+    formats: [zip]
+    name_template: "hello-cli_{{ .Os }}_{{ .Arch }}"
+    files:
+      - LICENSE.txt
+      - README.md
+
+release:
+  github:
+    owner: gioddiggi
+    name: hello-cli
+
+changelog:
+  use: git
