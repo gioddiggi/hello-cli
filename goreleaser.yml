@@ -5,7 +5,7 @@ dist: bin
 
 builds:
   - id: hello-cli
-    main: main
+    main: ./main.go
     goos:
       - linux
       - darwin
@@ -14,7 +14,7 @@ builds:
       - arm64
 
   - id: hello-cli-win
-    main: main
+    main: ./main.go
     goos:
       - windows
     goarch:
