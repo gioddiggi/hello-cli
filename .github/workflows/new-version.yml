@@ -17,6 +17,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           WITH_V: true
           DEFAULT_BUMP: patch
+          DRY_RUN: false
+
+      - name: Fetch tags
+        run: git fetch --tags
 
       - name: Update CHANGELOG
         id: changelog
