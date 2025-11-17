@@ -45,6 +45,6 @@ jobs:
         with:
           version: latest
           distribution: goreleaser
-          args: release --clean --release-notes <(echo "${{ steps.changelog.outputs.changes }}")
+          args: release --clean
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
