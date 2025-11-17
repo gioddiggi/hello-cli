@@ -27,7 +27,7 @@ archives:
     formats: [tar.gz]
     name_template: "hello-cli_{{ .Os }}_{{ .Arch }}"
     files:
-      - LICENSE.txt
+      - LICENSE
       - README.md
 
   - id: win-build
@@ -35,7 +35,7 @@ archives:
     formats: [zip]
     name_template: "hello-cli_{{ .Os }}_{{ .Arch }}"
     files:
-      - LICENSE.txt
+      - LICENSE
       - README.md
 
 release:
