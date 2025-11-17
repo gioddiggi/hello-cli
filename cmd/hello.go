@@ -16,4 +16,7 @@ func Execute() error {
 
 func init() {
 	rootCmd.AddCommand(internal.GreetCommand)
+	rootCmd.AddCommand(internal.QuoteCommand)
+	rootCmd.AddCommand(internal.VersionCommand)
+	rootCmd.AddCommand(internal.GoodbyeCommand)
 }
