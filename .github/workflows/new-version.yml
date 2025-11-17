@@ -28,6 +28,7 @@ jobs:
       - name: Create Release
         uses: ncipollo/release-action@v1.12.0
         with:
+          tag: ${{ steps.tagRepo.outputs.new_tag }}
           allowUpdates: true
           draft: false
           makeLatest: true
