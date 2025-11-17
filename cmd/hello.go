@@ -19,4 +19,7 @@ func init() {
 	rootCmd.AddCommand(internal.QuoteCommand)
 	rootCmd.AddCommand(internal.VersionCommand)
 	rootCmd.AddCommand(internal.GoodbyeCommand)
+	rootCmd.AddCommand(internal.JokeCommand)
+	rootCmd.AddCommand(internal.FortuneCommand)
+	rootCmd.AddCommand(internal.MotivateCommand)
 }
