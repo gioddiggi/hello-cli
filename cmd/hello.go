@@ -22,4 +22,5 @@ func init() {
 	rootCmd.AddCommand(internal.JokeCommand)
 	rootCmd.AddCommand(internal.FortuneCommand)
 	rootCmd.AddCommand(internal.MotivateCommand)
+	rootCmd.AddCommand(internal.CalcCommand)
 }
